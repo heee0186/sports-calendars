@@ -2,7 +2,7 @@
 
 KBL 홈페이지(www.kbl.or.kr)가 일정 화면에서 부르는 api.kbl.or.kr/match/list를 사용합니다.
 정규시즌과 플레이오프만 넣고 D리그·EASL은 뺍니다.
-경기가 끝나면 제목에 점수를 넣습니다. 예: "SK 81:73 소노"
+경기가 끝나면 제목에 점수를 넣습니다. 예: "SK:소노(73:81)"
 """
 import datetime as dt
 import json
@@ -61,7 +61,7 @@ def build(games, now, calname="KBL"):
             continue
         away, home = short(g.get("tnameA")), short(g.get("tnameH"))
         ended = g.get("isEnded") == 1 and g.get("scoreA") is not None
-        title = f"{away} {g['scoreA']}:{g['scoreH']} {home}" if ended else f"{away} vs {home}"
+        title = f"{away}:{home}({g['scoreA']}:{g['scoreH']})" if ended else f"{away} vs {home}"
         kind = g.get("seasonCategoryName") or ""
         if cat != "R" and kind:
             title += f" ({kind})"
