@@ -49,9 +49,9 @@ def fold(line):
     return "\r\n ".join(out)
 
 
-def build(games, now):
+def build(games, now, calname="KBL"):
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//heee0186//sports-calendars//KO",
-             "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:KBL", "X-WR-TIMEZONE:Asia/Seoul",
+             "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:" + esc(calname), "X-WR-TIMEZONE:Asia/Seoul",
              "REFRESH-INTERVAL;VALUE=DURATION:PT3H", "X-PUBLISHED-TTL:PT3H"]
     stamp = now.astimezone(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     n = 0
@@ -82,14 +82,7 @@ def build(games, now):
     return "\r\n".join(fold(l) for l in lines) + "\r\n", n
 
 
-def main(out="kbl.ics"):
-    now = dt.datetime.now(KST)
-    games = fetch(*season_range(now.date()))
-    if not isinstance(games, list):
-        sys.exit("KBL 응답 형식이 바뀌었어요: " + str(games)[:200])
-    text, n = build(games, now)
-    if n == 0:
-        sys.exit("경기를 하나도 못 받았어요. 기존 파일을 그대로 둡니다.")
+def write(out, text, n):
     # DTSTAMP만 바뀐 경우에는 파일을 덮어쓰지 않음 (불필요한 커밋 방지)
     try:
         old = open(out, encoding="utf-8", newline="").read()
@@ -102,6 +95,28 @@ def main(out="kbl.ics"):
     with open(out, "w", encoding="utf-8", newline="") as f:
         f.write(text)
     print(f"{out}: {n}경기")
+
+
+def main(folder="."):
+    now = dt.datetime.now(KST)
+    games = fetch(*season_range(now.date()))
+    if not isinstance(games, list):
+        sys.exit("KBL 응답 형식이 바뀌었어요: " + str(games)[:200])
+    text, n = build(games, now)
+    if n == 0:
+        sys.exit("경기를 하나도 못 받았어요. 기존 파일을 그대로 둡니다.")
+    write(f"{folder}/kbl.ics", text, n)
+    # 팀별 파일: kbl-sk.ics 등 (파일 이름은 KBL 로고 코드)
+    teams = {}
+    for g in games:
+        if not (g.get("seasonCategory") or "").startswith(SKIP):
+            teams[g["logoH"]] = g["tnameH"]
+            teams[g["logoA"]] = g["tnameA"]
+    for code, name in sorted(teams.items()):
+        mine = [g for g in games if code in (g.get("logoH"), g.get("logoA"))]
+        text, n = build(mine, now, "KBL " + name)
+        if n:
+            write(f"{folder}/kbl-{code}.ics", text, n)
 
 
 if __name__ == "__main__":
