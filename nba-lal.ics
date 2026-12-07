@@ -1,0 +1,859 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//heee0186//sports-calendars//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NBA 레이커스
+X-WR-TIMEZONE:Asia/Seoul
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+X-PUBLISHED-TTL:PT3H
+BEGIN:VEVENT
+UID:nba-401909092@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261022T020000Z
+DTEND:20261022T043000Z
+SUMMARY:워리어스:레이커스(105:127)
+LOCATION:crypto.com Arena
+DESCRIPTION:GS Golden State Warriors (원정) vs LAL Los Angeles Lakers (
+ 홈)\n미국 중계: ESPN
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909851@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261024T020000Z
+DTEND:20261024T043000Z
+SUMMARY:클리퍼스:레이커스(117:125)
+LOCATION:crypto.com Arena
+DESCRIPTION:LAC LA Clippers (원정) vs LAL Los Angeles Lakers (홈)\n미
+ 국 중계: NBA League Pass\, Spectrum Sports Net\, Spectrum Sports Net +\
+ , ClipperVision
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909861@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261025T210000Z
+DTEND:20261025T233000Z
+SUMMARY:레이커스:재즈(132:123)
+LOCATION:Delta Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs UTAH Utah Jazz (홈)\n미
+ 국 중계: NBA League Pass\, Spectrum Sports Net\, Spectrum Sports Net +\
+ , KJZZ-TV\, Jazz+
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909880@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261028T030000Z
+DTEND:20261028T053000Z
+SUMMARY:블레이저스:레이커스(136:129)
+LOCATION:crypto.com Arena
+DESCRIPTION:POR Portland Trail Blazers (원정) vs LAL Los Angeles Lakers 
+ (홈)\n미국 중계: Peacock\, NBC\, Spectrum Sports Net\, Spectrum Sport
+ s Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909892@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261029T023000Z
+DTEND:20261029T050000Z
+SUMMARY:레이커스:클리퍼스(103:87)
+LOCATION:Intuit Dome
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs LAC LA Clippers (홈)\n미
+ 국 중계: NBA League Pass\, Spectrum Sports Net\, Spectrum Sports Net +\
+ , KTLA\, ClipperVision
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909285@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261031T020000Z
+DTEND:20261031T043000Z
+SUMMARY:레이커스:워리어스(95:112)
+LOCATION:Chase Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs GS Golden State Warriors (
+ 홈)\n미국 중계: Prime Video
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909906@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261102T020000Z
+DTEND:20261102T043000Z
+SUMMARY:랩터스:레이커스(125:131)
+LOCATION:crypto.com Arena
+DESCRIPTION:TOR Toronto Raptors (원정) vs LAL Los Angeles Lakers (홈)\n
+ 미국 중계: NBA League Pass\, Spectrum Sports Net\, Spectrum Sports Net
+  +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909921@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261103T030000Z
+DTEND:20261103T053000Z
+SUMMARY:히트:레이커스(117:138)
+LOCATION:crypto.com Arena
+DESCRIPTION:MIA Miami Heat (원정) vs LAL Los Angeles Lakers (홈)\n미
+ 국 중계: NBA League Pass\, Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909934@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261105T030000Z
+DTEND:20261105T053000Z
+SUMMARY:레이커스:킹스(116:103)
+LOCATION:Golden 1 Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs SAC Sacramento Kings (홈)\
+ n미국 중계: Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909294@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261107T030000Z
+DTEND:20261107T053000Z
+SUMMARY:블레이저스:레이커스(118:124)
+LOCATION:crypto.com Arena
+DESCRIPTION:POR Portland Trail Blazers (원정) vs LAL Los Angeles Lakers 
+ (홈)\n미국 중계: Prime Video\, Spectrum Sports Net\, Spectrum Sports 
+ Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909946@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261108T230000Z
+DTEND:20261109T013000Z
+SUMMARY:레이커스:피스톤스(121:116)
+LOCATION:Little Caesars Arena
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs DET Detroit Pistons (홈)\n
+ 미국 중계: NBA TV\, Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909952@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261110T000000Z
+DTEND:20261110T023000Z
+SUMMARY:레이커스:호크스(124:114)
+LOCATION:State Farm Arena
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs ATL Atlanta Hawks (홈)\n
+ 미국 중계: Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909971@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261112T010000Z
+DTEND:20261112T033000Z
+SUMMARY:레이커스:벅스(123:112)
+LOCATION:Fiserv Forum
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs MIL Milwaukee Bucks (홈)\n
+ 미국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, MyMi\, Bucks 
+ App
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909986@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261115T210000Z
+DTEND:20261115T233000Z
+SUMMARY:레이커스:선즈(131:123)
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs PHX Phoenix Suns (홈)\n미
+ 국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, Arizona's Family
+  3TV\, Suns Live
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910005@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261118T040000Z
+DTEND:20261118T063000Z
+SUMMARY:호네츠:레이커스(114:118)
+LOCATION:crypto.com Arena
+DESCRIPTION:CHA Charlotte Hornets (원정) vs LAL Los Angeles Lakers (홈)
+ \n미국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, NBC
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910017@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261119T030000Z
+DTEND:20261119T053000Z
+SUMMARY:재즈:레이커스(109:97)
+LOCATION:crypto.com Arena
+DESCRIPTION:UTAH Utah Jazz (원정) vs LAL Los Angeles Lakers (홈)\n미
+ 국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, KJZZ-TV\, Jazz+
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909313@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261121T030000Z
+DTEND:20261121T053000Z
+SUMMARY:킹스:레이커스(104:106)
+LOCATION:crypto.com Arena
+DESCRIPTION:SAC Sacramento Kings (원정) vs LAL Los Angeles Lakers (홈)\
+ n미국 중계: Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910044@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261124T030000Z
+DTEND:20261124T053000Z
+SUMMARY:재즈:레이커스(94:109)
+LOCATION:crypto.com Arena
+DESCRIPTION:UTAH Utah Jazz (원정) vs LAL Los Angeles Lakers (홈)\n미
+ 국 중계: NBA TV\, Spectrum Sports Net\, Spectrum Sports Net +\, KJZZ-TV
+ \, Jazz+
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909333@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261128T023000Z
+DTEND:20261128T050000Z
+SUMMARY:레이커스:스퍼스(96:99)
+LOCATION:Frost Bank Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs SA San Antonio Spurs (홈)\
+ n미국 중계: Prime Video
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910051@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261129T210000Z
+DTEND:20261129T233000Z
+SUMMARY:레이커스:그리즐리스(103:95)
+LOCATION:FedExForum
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs MEM Memphis Grizzlies (홈)
+ \n미국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, DAZN MEM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910064@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261201T003000Z
+DTEND:20261201T030000Z
+SUMMARY:레이커스:로케츠(105:110)
+LOCATION:Toyota Center (Houston)
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs HOU Houston Rockets (홈)\n
+ 미국 중계: NBCSN
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910081@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261203T010000Z
+DTEND:20261203T033000Z
+SUMMARY:레이커스:펠리컨스(129:123)
+LOCATION:Smoothie King Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs NO New Orleans Pelicans (
+ 홈)\n미국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, GCSEN\,
+  Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401937101@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261207T000000Z
+DTEND:20261207T023000Z
+SUMMARY:레이커스 vs 썬더
+LOCATION:Paycom Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs OKC Oklahoma City Thunder (
+ 홈)\n미국 중계: KSBI\, Thunder App\, Spectrum Sports Net\, Spectrum S
+ ports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401937115@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261211T030000Z
+DTEND:20261211T053000Z
+SUMMARY:재즈 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:UTAH Utah Jazz (원정) vs LAL Los Angeles Lakers (홈)\n미
+ 국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, KJZZ-TV\, Jazz+
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910114@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261215T030000Z
+DTEND:20261215T053000Z
+SUMMARY:펠리컨스 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:NO New Orleans Pelicans (원정) vs LAL Los Angeles Lakers (
+ 홈)\n미국 중계: NBA TV\, Spectrum Sports Net\, Spectrum Sports Net +\
+ , GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910129@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261217T023000Z
+DTEND:20261217T050000Z
+SUMMARY:레이커스 vs 팀버울브스
+LOCATION:Target Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs MIN Minnesota Timberwolves 
+ (홈)\n미국 중계: ESPN\, Spectrum Sports Net\, Spectrum Sports Net +\,
+  DAZN MIN
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910142@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261219T010000Z
+DTEND:20261219T033000Z
+SUMMARY:레이커스 vs 팀버울브스
+LOCATION:Target Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs MIN Minnesota Timberwolves 
+ (홈)\n미국 중계: Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910148@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261220T020000Z
+DTEND:20261220T043000Z
+SUMMARY:레이커스 vs 너게츠
+LOCATION:Ball Arena
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs DEN Denver Nuggets (홈)\n
+ 미국 중계: NBA TV\, Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910167@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261222T030000Z
+DTEND:20261222T053000Z
+SUMMARY:페이서스 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:IND Indiana Pacers (원정) vs LAL Los Angeles Lakers (홈)\n
+ 미국 중계: NBA TV\, Spectrum Sports Net\, Spectrum Sports Net +\, DAZN
+  IND
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910184@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261224T030000Z
+DTEND:20261224T053000Z
+SUMMARY:너게츠 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:DEN Denver Nuggets (원정) vs LAL Los Angeles Lakers (홈)\n
+ 미국 중계: Prime Video\, Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909099@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261225T220000Z
+DTEND:20261226T003000Z
+SUMMARY:식서스 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:PHI Philadelphia 76ers (원정) vs LAL Los Angeles Lakers (홈
+ )\n미국 중계: ABC\, ESPN
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910206@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261228T020000Z
+DTEND:20261228T043000Z
+SUMMARY:그리즐리스 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:MEM Memphis Grizzlies (원정) vs LAL Los Angeles Lakers (홈)
+ \n미국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, DAZN MEM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910219@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261230T033000Z
+DTEND:20261230T060000Z
+SUMMARY:로케츠 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:HOU Houston Rockets (원정) vs LAL Los Angeles Lakers (홈)\n
+ 미국 중계: NBC\, Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910232@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270101T010000Z
+DTEND:20270101T033000Z
+SUMMARY:레이커스 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs NO New Orleans Pelicans (
+ 홈)\n미국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, GCSEN\,
+  Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910246@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270103T010000Z
+DTEND:20270103T033000Z
+SUMMARY:레이커스 vs 불스
+LOCATION:United Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs CHI Chicago Bulls (홈)\n
+ 미국 중계: Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910254@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270104T000000Z
+DTEND:20270104T023000Z
+SUMMARY:레이커스 vs 랩터스
+LOCATION:Scotiabank Arena
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs TOR Toronto Raptors (홈)\n
+ 미국 중계: Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910268@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270106T000000Z
+DTEND:20270106T023000Z
+SUMMARY:레이커스 vs 위저즈
+LOCATION:Capital One Arena
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs WSH Washington Wizards (홈
+ )\n미국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, MNMT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910289@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270108T030000Z
+DTEND:20270108T053000Z
+SUMMARY:셀틱스 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:BOS Boston Celtics (원정) vs LAL Los Angeles Lakers (홈)\n
+ 미국 중계: Prime Video\, Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910297@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270109T030000Z
+DTEND:20270109T053000Z
+SUMMARY:피스톤스 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:DET Detroit Pistons (원정) vs LAL Los Angeles Lakers (홈)\n
+ 미국 중계: Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910318@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270112T030000Z
+DTEND:20270112T053000Z
+SUMMARY:레이커스 vs 클리퍼스
+LOCATION:Intuit Dome
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs LAC LA Clippers (홈)\n미
+ 국 중계: NBCSN\, Spectrum Sports Net\, Spectrum Sports Net +\, ClipperV
+ ision
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910333@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270114T030000Z
+DTEND:20270114T053000Z
+SUMMARY:레이커스 vs 블레이저스
+LOCATION:Moda Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs POR Portland Trail Blazers 
+ (홈)\n미국 중계: KUNP 16\, Spectrum Sports Net\, BlazerVision\, Spect
+ rum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910341@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270115T030000Z
+DTEND:20270115T053000Z
+SUMMARY:매직 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:ORL Orlando Magic (원정) vs LAL Los Angeles Lakers (홈)\n
+ 미국 중계: NBA TV\, Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910364@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270118T020000Z
+DTEND:20270118T043000Z
+SUMMARY:벅스 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:MIL Milwaukee Bucks (원정) vs LAL Los Angeles Lakers (홈)\n
+ 미국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, MyMi\, Bucks 
+ App
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910374@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270120T030000Z
+DTEND:20270120T053000Z
+SUMMARY:레이커스 vs 킹스
+LOCATION:Golden 1 Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs SAC Sacramento Kings (홈)\
+ n미국 중계: Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910388@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270122T030000Z
+DTEND:20270122T053000Z
+SUMMARY:레이커스 vs 워리어스
+LOCATION:Chase Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs GS Golden State Warriors (
+ 홈)\n미국 중계: Prime Video
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910398@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270123T030000Z
+DTEND:20270123T053000Z
+SUMMARY:킹스 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:SAC Sacramento Kings (원정) vs LAL Los Angeles Lakers (홈)\
+ n미국 중계: Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910408@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270124T210000Z
+DTEND:20270124T233000Z
+SUMMARY:위저즈 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:WSH Washington Wizards (원정) vs LAL Los Angeles Lakers (홈
+ )\n미국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, MNMT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910427@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270127T040000Z
+DTEND:20270127T063000Z
+SUMMARY:썬더 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:OKC Oklahoma City Thunder (원정) vs LAL Los Angeles Lakers (
+ 홈)\n미국 중계: NBC\, Spectrum Sports Net\, KSBI\, Spectrum Sports Ne
+ t +\, Thunder App
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910437@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270129T000000Z
+DTEND:20270129T023000Z
+SUMMARY:레이커스 vs 페이서스
+LOCATION:Gainbridge Fieldhouse
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs IND Indiana Pacers (홈)\n
+ 미국 중계: Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910457@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270131T013000Z
+DTEND:20270131T040000Z
+SUMMARY:레이커스 vs 닉스
+LOCATION:Madison Square Garden
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs NY New York Knicks (홈)\n
+ 미국 중계: ABC
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910464@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270201T000000Z
+DTEND:20270201T023000Z
+SUMMARY:레이커스 vs 호네츠
+LOCATION:Spectrum Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs CHA Charlotte Hornets (홈)
+ \n미국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, DAZN CHA
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910477@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270203T010000Z
+DTEND:20270203T033000Z
+SUMMARY:레이커스 vs 셀틱스
+LOCATION:TD Garden
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs BOS Boston Celtics (홈)\n
+ 미국 중계: NBC
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910489@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270205T003000Z
+DTEND:20270205T030000Z
+SUMMARY:레이커스 vs 네츠
+LOCATION:Barclays Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs BKN Brooklyn Nets (홈)\n
+ 미국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, DAZN (YES)
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910511@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270207T013000Z
+DTEND:20270207T040000Z
+SUMMARY:레이커스 vs 스퍼스
+LOCATION:Frost Bank Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs SA San Antonio Spurs (홈)\
+ n미국 중계: ABC
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910527@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270209T023000Z
+DTEND:20270209T050000Z
+SUMMARY:레이커스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs PHX Phoenix Suns (홈)\n미
+ 국 중계: NBCSN\, Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910544@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270211T030000Z
+DTEND:20270211T053000Z
+SUMMARY:클리퍼스 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:LAC LA Clippers (원정) vs LAL Los Angeles Lakers (홈)\n미
+ 국 중계: ESPN\, Spectrum Sports Net\, Spectrum Sports Net +\, KTLA\, Cl
+ ipperVision
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910559@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270213T033000Z
+DTEND:20270213T060000Z
+SUMMARY:너게츠 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:DEN Denver Nuggets (원정) vs LAL Los Angeles Lakers (홈)\n
+ 미국 중계: ESPN\, Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910580@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270217T030000Z
+DTEND:20270217T053000Z
+SUMMARY:불스 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:CHI Chicago Bulls (원정) vs LAL Los Angeles Lakers (홈)\n
+ 미국 중계: Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910598@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270219T030000Z
+DTEND:20270219T053000Z
+SUMMARY:로케츠 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:HOU Houston Rockets (원정) vs LAL Los Angeles Lakers (홈)\n
+ 미국 중계: Prime Video\, Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910615@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270227T030000Z
+DTEND:20270227T053000Z
+SUMMARY:레이커스 vs 너게츠
+LOCATION:Ball Arena
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs DEN Denver Nuggets (홈)\n
+ 미국 중계: ESPN\, Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910624@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270228T203000Z
+DTEND:20270228T230000Z
+SUMMARY:레이커스 vs 매버릭스
+LOCATION:American Airlines Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs DAL Dallas Mavericks (홈)\
+ n미국 중계: ABC
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910639@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270303T000000Z
+DTEND:20270303T023000Z
+SUMMARY:레이커스 vs 매직
+LOCATION:Kia Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs ORL Orlando Magic (홈)\n
+ 미국 중계: Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910656@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270305T000000Z
+DTEND:20270305T023000Z
+SUMMARY:레이커스 vs 식서스
+LOCATION:Xfinity Mobile Arena
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs PHI Philadelphia 76ers (홈
+ )\n미국 중계: Prime Video\, Spectrum Sports Net\, Spectrum Sports Net 
+ +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910673@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270307T013000Z
+DTEND:20270307T040000Z
+SUMMARY:썬더 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:OKC Oklahoma City Thunder (원정) vs LAL Los Angeles Lakers (
+ 홈)\n미국 중계: ABC
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910680@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270308T033000Z
+DTEND:20270308T060000Z
+SUMMARY:네츠 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:BKN Brooklyn Nets (원정) vs LAL Los Angeles Lakers (홈)\n
+ 미국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, DAZN (YES)
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910711@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270312T030000Z
+DTEND:20270312T053000Z
+SUMMARY:닉스 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:NY New York Knicks (원정) vs LAL Los Angeles Lakers (홈)\n
+ 미국 중계: Prime Video
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910718@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270313T030000Z
+DTEND:20270313T053000Z
+SUMMARY:캐벌리어스 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:CLE Cleveland Cavaliers (원정) vs LAL Los Angeles Lakers (
+ 홈)\n미국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, DAZN CL
+ E
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910733@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270315T020000Z
+DTEND:20270315T043000Z
+SUMMARY:워리어스 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:GS Golden State Warriors (원정) vs LAL Los Angeles Lakers (
+ 홈)\n미국 중계: NBC
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910747@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270317T020000Z
+DTEND:20270317T043000Z
+SUMMARY:레이커스 vs 블레이저스
+LOCATION:Moda Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs POR Portland Trail Blazers 
+ (홈)\n미국 중계: KUNP 16\, Spectrum Sports Net\, BlazerVision\, Spect
+ rum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910755@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270318T020000Z
+DTEND:20270318T043000Z
+SUMMARY:선즈 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:PHX Phoenix Suns (원정) vs LAL Los Angeles Lakers (홈)\n미
+ 국 중계: ESPN\, Spectrum Sports Net\, Spectrum Sports Net +\, Arizona's
+  Family 3TV\, Suns Live
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910770@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270320T020000Z
+DTEND:20270320T043000Z
+SUMMARY:호크스 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:ATL Atlanta Hawks (원정) vs LAL Los Angeles Lakers (홈)\n
+ 미국 중계: Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910785@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270322T020000Z
+DTEND:20270322T043000Z
+SUMMARY:매버릭스 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:DAL Dallas Mavericks (원정) vs LAL Los Angeles Lakers (홈)\
+ n미국 중계: NBC
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910796@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270324T000000Z
+DTEND:20270324T023000Z
+SUMMARY:레이커스 vs 히트
+LOCATION:Kaseya Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs MIA Miami Heat (홈)\n미
+ 국 중계: NBC\, Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910811@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270325T230000Z
+DTEND:20270326T013000Z
+SUMMARY:레이커스 vs 캐벌리어스
+LOCATION:Rocket Arena
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs CLE Cleveland Cavaliers (
+ 홈)\n미국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, DAZN CL
+ E
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910833@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270328T190000Z
+DTEND:20270328T213000Z
+SUMMARY:레이커스 vs 로케츠
+LOCATION:Toyota Center (Houston)
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs HOU Houston Rockets (홈)\n
+ 미국 중계: ESPN\, Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910851@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270331T000000Z
+DTEND:20270331T023000Z
+SUMMARY:레이커스 vs 그리즐리스
+LOCATION:FedExForum
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs MEM Memphis Grizzlies (홈)
+ \n미국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, DAZN MEM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910867@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270402T013000Z
+DTEND:20270402T040000Z
+SUMMARY:레이커스 vs 썬더
+LOCATION:Paycom Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs OKC Oklahoma City Thunder (
+ 홈)\n미국 중계: Prime Video\, Spectrum Sports Net\, Spectrum Sports N
+ et +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910894@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270405T020000Z
+DTEND:20270405T043000Z
+SUMMARY:스퍼스 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:SA San Antonio Spurs (원정) vs LAL Los Angeles Lakers (홈)\
+ n미국 중계: NBC
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910906@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270407T020000Z
+DTEND:20270407T043000Z
+SUMMARY:매버릭스 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:DAL Dallas Mavericks (원정) vs LAL Los Angeles Lakers (홈)\
+ n미국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, KFAA-TV\, Ma
+ vsTV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910916@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270408T020000Z
+DTEND:20270408T043000Z
+SUMMARY:팀버울브스 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:MIN Minnesota Timberwolves (원정) vs LAL Los Angeles Lakers 
+ (홈)\n미국 중계: ESPN\, Spectrum Sports Net\, Spectrum Sports Net +\,
+  DAZN MIN
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910934@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270410T020000Z
+DTEND:20270410T043000Z
+SUMMARY:팀버울브스 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:MIN Minnesota Timberwolves (원정) vs LAL Los Angeles Lakers 
+ (홈)\n미국 중계: Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910951@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270412T003000Z
+DTEND:20270412T030000Z
+SUMMARY:선즈 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:PHX Phoenix Suns (원정) vs LAL Los Angeles Lakers (홈)\n미
+ 국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, Suns Live\, Ariz
+ ona's Family 3TV
+END:VEVENT
+END:VCALENDAR

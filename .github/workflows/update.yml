@@ -2,8 +2,8 @@ name: 일정 갱신
 
 on:
   schedule:
-    # 한국 시간 오후 2시~밤 11시 매시 + 새벽 6시 (경기 끝난 뒤 결과 반영)
-    - cron: "7 5-14 * * *"
+    # 한국 시간 오전 10시~밤 11시 매시 + 새벽 6시 (경기 끝난 뒤 결과 반영 — NBA는 한국 오전·낮)
+    - cron: "7 1-14 * * *"
     - cron: "7 21 * * *"
   workflow_dispatch:
   push:
@@ -27,6 +27,10 @@ jobs:
           python-version: "3.12"
       - name: KBL
         run: python scripts/kbl.py .
+        continue-on-error: true
+      - name: NBA
+        run: python scripts/nba.py .
+        continue-on-error: true
       - name: 바뀐 것만 커밋
         run: |
           if [ -n "$(git status --porcelain)" ]; then

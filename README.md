@@ -20,3 +20,41 @@
 - 경기 후: `SK:소노(73:81)` (원정:홈(원정 점수:홈 점수))
 - 장소와 중계 채널은 일정 설명에 들어 있습니다.
 - 데이터 출처: KBL 홈페이지가 쓰는 일정 API. 공식 공개 API가 아니라 바뀌면 갱신이 멈출 수 있습니다. 갱신이 실패하면 기존 파일은 그대로 남습니다.
+
+## NBA
+
+데이터: ESPN 공개 일정 API. 시간은 한국 시간, 팀 이름은 한글. 경기 전 `썬더 vs 스퍼스`, 끝나면 `썬더:스퍼스(116:104)` (원정이 앞).
+
+| 팀 | 구독 주소 |
+| --- | --- |
+| 전체 | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba.ics` |
+| 그리즐리스 (MEM) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-mem.ics` |
+| 너게츠 (DEN) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-den.ics` |
+| 네츠 (BKN) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-bkn.ics` |
+| 닉스 (NY) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-ny.ics` |
+| 랩터스 (TOR) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-tor.ics` |
+| 레이커스 (LAL) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-lal.ics` |
+| 로케츠 (HOU) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-hou.ics` |
+| 매버릭스 (DAL) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-dal.ics` |
+| 매직 (ORL) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-orl.ics` |
+| 벅스 (MIL) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-mil.ics` |
+| 불스 (CHI) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-chi.ics` |
+| 블레이저스 (POR) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-por.ics` |
+| 선즈 (PHX) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-phx.ics` |
+| 셀틱스 (BOS) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-bos.ics` |
+| 스퍼스 (SA) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-sa.ics` |
+| 식서스 (PHI) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-phi.ics` |
+| 썬더 (OKC) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-okc.ics` |
+| 워리어스 (GS) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-gs.ics` |
+| 위저즈 (WSH) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-wsh.ics` |
+| 재즈 (UTAH) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-utah.ics` |
+| 캐벌리어스 (CLE) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-cle.ics` |
+| 클리퍼스 (LAC) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-lac.ics` |
+| 킹스 (SAC) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-sac.ics` |
+| 팀버울브스 (MIN) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-min.ics` |
+| 페이서스 (IND) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-ind.ics` |
+| 펠리컨스 (NO) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-no.ics` |
+| 피스톤스 (DET) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-det.ics` |
+| 호네츠 (CHA) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-cha.ics` |
+| 호크스 (ATL) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-atl.ics` |
+| 히트 (MIA) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-mia.ics` |

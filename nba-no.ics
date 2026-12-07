@@ -1,0 +1,833 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//heee0186//sports-calendars//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NBA 펠리컨스
+X-WR-TIMEZONE:Asia/Seoul
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+X-PUBLISHED-TTL:PT3H
+BEGIN:VEVENT
+UID:nba-401909839@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261022T000000Z
+DTEND:20261022T023000Z
+SUMMARY:페이서스:펠리컨스(123:120)
+LOCATION:Smoothie King Center
+DESCRIPTION:IND Indiana Pacers (원정) vs NO New Orleans Pelicans (홈)\n
+ 미국 중계: NBA League Pass\, GCSEN\, Pelicans.com\, DAZN IND
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909849@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261024T013000Z
+DTEND:20261024T040000Z
+SUMMARY:펠리컨스:재즈(119:120)
+LOCATION:Delta Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs UTAH Utah Jazz (홈)\n미
+ 국 중계: NBA League Pass\, KJZZ-TV\, Jazz+\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909859@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261025T010000Z
+DTEND:20261025T033000Z
+SUMMARY:펠리컨스:너게츠(135:141)
+LOCATION:Ball Arena
+DESCRIPTION:NO New Orleans Pelicans (원정) vs DEN Denver Nuggets (홈)\n
+ 미국 중계: NBA League Pass\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909889@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261029T000000Z
+DTEND:20261029T023000Z
+SUMMARY:너게츠:펠리컨스(104:91)
+LOCATION:Smoothie King Center
+DESCRIPTION:DEN Denver Nuggets (원정) vs NO New Orleans Pelicans (홈)\n
+ 미국 중계: NBA League Pass\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909894@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261030T000000Z
+DTEND:20261030T023000Z
+SUMMARY:킹스:펠리컨스(120:132)
+LOCATION:Smoothie King Center
+DESCRIPTION:SAC Sacramento Kings (원정) vs NO New Orleans Pelicans (홈)
+ \n미국 중계: NBA League Pass\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909898@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261031T230000Z
+DTEND:20261101T013000Z
+SUMMARY:호크스:펠리컨스(99:121)
+LOCATION:Smoothie King Center
+DESCRIPTION:ATL Atlanta Hawks (원정) vs NO New Orleans Pelicans (홈)\n
+ 미국 중계: NBA League Pass\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909914@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261103T010000Z
+DTEND:20261103T033000Z
+SUMMARY:펠리컨스:그리즐리스(135:134)
+LOCATION:FedExForum
+DESCRIPTION:NO New Orleans Pelicans (원정) vs MEM Memphis Grizzlies (홈
+ )\n미국 중계: NBA League Pass\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909928@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261105T010000Z
+DTEND:20261105T033000Z
+SUMMARY:재즈:펠리컨스(113:120)
+LOCATION:Smoothie King Center
+DESCRIPTION:UTAH Utah Jazz (원정) vs NO New Orleans Pelicans (홈)\n미
+ 국 중계: GCSEN\, Pelicans.com\, KJZZ-TV\, Jazz+
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909293@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261107T010000Z
+DTEND:20261107T033000Z
+SUMMARY:팀버울브스:펠리컨스(115:109)
+LOCATION:Smoothie King Center
+DESCRIPTION:MIN Minnesota Timberwolves (원정) vs NO New Orleans Pelicans
+  (홈)\n미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909950@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261109T020000Z
+DTEND:20261109T043000Z
+SUMMARY:펠리컨스:클리퍼스(123:139)
+LOCATION:Intuit Dome
+DESCRIPTION:NO New Orleans Pelicans (원정) vs LAC LA Clippers (홈)\n미
+ 국 중계: ClipperVision\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909959@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261110T030000Z
+DTEND:20261110T053000Z
+SUMMARY:펠리컨스:워리어스(87:138)
+LOCATION:Chase Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs GS Golden State Warriors (
+ 홈)\n미국 중계: NBA TV\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909972@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261112T010000Z
+DTEND:20261112T033000Z
+SUMMARY:네츠:펠리컨스(145:111)
+LOCATION:Smoothie King Center
+DESCRIPTION:BKN Brooklyn Nets (원정) vs NO New Orleans Pelicans (홈)\n
+ 미국 중계: DAZN (YES)\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909300@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261114T010000Z
+DTEND:20261114T033000Z
+SUMMARY:그리즐리스:펠리컨스(142:111)
+LOCATION:Smoothie King Center
+DESCRIPTION:MEM Memphis Grizzlies (원정) vs NO New Orleans Pelicans (홈
+ )\n미국 중계: GCSEN\, Pelicans.com\, DAZN MEM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909980@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261115T000000Z
+DTEND:20261115T023000Z
+SUMMARY:너게츠:펠리컨스(116:108)
+LOCATION:Smoothie King Center
+DESCRIPTION:DEN Denver Nuggets (원정) vs NO New Orleans Pelicans (홈)\n
+ 미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910000@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261117T010000Z
+DTEND:20261117T033000Z
+SUMMARY:워리어스:펠리컨스(94:115)
+LOCATION:Smoothie King Center
+DESCRIPTION:GS Golden State Warriors (원정) vs NO New Orleans Pelicans (
+ 홈)\n미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910013@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261119T010000Z
+DTEND:20261119T033000Z
+SUMMARY:피스톤스:펠리컨스(122:109)
+LOCATION:Smoothie King Center
+DESCRIPTION:DET Detroit Pistons (원정) vs NO New Orleans Pelicans (홈)\
+ n미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909310@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261121T010000Z
+DTEND:20261121T033000Z
+SUMMARY:펠리컨스:썬더(120:126)
+LOCATION:Paycom Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs OKC Oklahoma City Thunder 
+ (홈)\n미국 중계: KSBI\, Thunder App\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910027@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261122T010000Z
+DTEND:20261122T033000Z
+SUMMARY:펠리컨스:스퍼스(91:114)
+LOCATION:Frost Bank Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs SA San Antonio Spurs (홈)
+ \n미국 중계: DAZN SAS\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910042@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261124T010000Z
+DTEND:20261124T033000Z
+SUMMARY:선즈:펠리컨스(123:119)
+LOCATION:Smoothie King Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs NO New Orleans Pelicans (홈)\n
+ 미국 중계: Suns Live\, GCSEN\, Pelicans.com\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909335@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261128T023000Z
+DTEND:20261128T050000Z
+SUMMARY:펠리컨스:클리퍼스(105:104)
+LOCATION:Intuit Dome
+DESCRIPTION:NO New Orleans Pelicans (원정) vs LAC LA Clippers (홈)\n미
+ 국 중계: ClipperVision\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910058@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261129T230000Z
+DTEND:20261130T013000Z
+SUMMARY:펠리컨스:블레이저스(109:112)
+LOCATION:Moda Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs POR Portland Trail Blazers
+  (홈)\n미국 중계: BlazerVision\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910067@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261201T030000Z
+DTEND:20261201T053000Z
+SUMMARY:펠리컨스:킹스(113:105)
+LOCATION:Golden 1 Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs SAC Sacramento Kings (홈)
+ \n미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910081@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261203T010000Z
+DTEND:20261203T033000Z
+SUMMARY:레이커스:펠리컨스(129:123)
+LOCATION:Smoothie King Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs NO New Orleans Pelicans (
+ 홈)\n미국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, GCSEN\,
+  Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401937106@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261208T010000Z
+DTEND:20261208T033000Z
+SUMMARY:워리어스 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:GS Golden State Warriors (원정) vs NO New Orleans Pelicans (
+ 홈)\n미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401937110@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261211T003000Z
+DTEND:20261211T030000Z
+SUMMARY:펠리컨스 vs 네츠
+LOCATION:Barclays Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs BKN Brooklyn Nets (홈)\n
+ 미국 중계: DAZN (YES)\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910103@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261214T020000Z
+DTEND:20261214T043000Z
+SUMMARY:펠리컨스 vs 킹스
+LOCATION:Golden 1 Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs SAC Sacramento Kings (홈)
+ \n미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910114@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261215T030000Z
+DTEND:20261215T053000Z
+SUMMARY:펠리컨스 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:NO New Orleans Pelicans (원정) vs LAL Los Angeles Lakers (
+ 홈)\n미국 중계: NBA TV\, Spectrum Sports Net\, Spectrum Sports Net +\
+ , GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910126@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261217T010000Z
+DTEND:20261217T033000Z
+SUMMARY:닉스 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:NY New York Knicks (원정) vs NO New Orleans Pelicans (홈)\n
+ 미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910143@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261219T010000Z
+DTEND:20261219T033000Z
+SUMMARY:킹스 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:SAC Sacramento Kings (원정) vs NO New Orleans Pelicans (홈)
+ \n미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910155@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261221T000000Z
+DTEND:20261221T023000Z
+SUMMARY:스퍼스 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:SA San Antonio Spurs (원정) vs NO New Orleans Pelicans (홈)
+ \n미국 중계: GCSEN\, Pelicans.com\, DAZN SAS
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910165@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261222T010000Z
+DTEND:20261222T033000Z
+SUMMARY:그리즐리스 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:MEM Memphis Grizzlies (원정) vs NO New Orleans Pelicans (홈
+ )\n미국 중계: GCSEN\, Pelicans.com\, DAZN MEM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910182@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261224T010000Z
+DTEND:20261224T033000Z
+SUMMARY:썬더 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:OKC Oklahoma City Thunder (원정) vs NO New Orleans Pelicans 
+ (홈)\n미국 중계: KSBI\, GCSEN\, Pelicans.com\, Thunder App
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910190@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261226T230000Z
+DTEND:20261227T013000Z
+SUMMARY:펠리컨스 vs 네츠
+LOCATION:Barclays Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs BKN Brooklyn Nets (홈)\n
+ 미국 중계: DAZN (YES)\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910207@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261229T003000Z
+DTEND:20261229T030000Z
+SUMMARY:펠리컨스 vs 랩터스
+LOCATION:Scotiabank Arena
+DESCRIPTION:NO New Orleans Pelicans (원정) vs TOR Toronto Raptors (홈)\
+ n미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910220@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261231T000000Z
+DTEND:20261231T023000Z
+SUMMARY:펠리컨스 vs 피스톤스
+LOCATION:Little Caesars Arena
+DESCRIPTION:NO New Orleans Pelicans (원정) vs DET Detroit Pistons (홈)\
+ n미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910232@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270101T010000Z
+DTEND:20270101T033000Z
+SUMMARY:레이커스 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs NO New Orleans Pelicans (
+ 홈)\n미국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, GCSEN\,
+  Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910244@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270103T000000Z
+DTEND:20270103T023000Z
+SUMMARY:히트 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:MIA Miami Heat (원정) vs NO New Orleans Pelicans (홈)\n미
+ 국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910261@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270105T010000Z
+DTEND:20270105T033000Z
+SUMMARY:매버릭스 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:DAL Dallas Mavericks (원정) vs NO New Orleans Pelicans (홈)
+ \n미국 중계: GCSEN\, Pelicans.com\, KFAA-TV\, MavsTV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910276@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270107T010000Z
+DTEND:20270107T033000Z
+SUMMARY:블레이저스 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:POR Portland Trail Blazers (원정) vs NO New Orleans Pelicans
+  (홈)\n미국 중계: BlazerVision\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910294@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270109T010000Z
+DTEND:20270109T033000Z
+SUMMARY:매직 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:ORL Orlando Magic (원정) vs NO New Orleans Pelicans (홈)\n
+ 미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910307@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270110T230000Z
+DTEND:20270111T013000Z
+SUMMARY:펠리컨스 vs 히트
+LOCATION:Kaseya Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs MIA Miami Heat (홈)\n미
+ 국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910334@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270114T190000Z
+DTEND:20270114T213000Z
+SUMMARY:펠리컨스 vs 스퍼스
+LOCATION:Accor Arena
+DESCRIPTION:NO New Orleans Pelicans (원정) vs SA San Antonio Spurs (홈)
+ \n미국 중계: Prime Video
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910357@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270117T153000Z
+DTEND:20270117T180000Z
+SUMMARY:스퍼스 vs 펠리컨스
+LOCATION:Co-op Live
+DESCRIPTION:SA San Antonio Spurs (원정) vs NO New Orleans Pelicans (홈)
+ \n미국 중계: Prime Video
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910380@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270121T010000Z
+DTEND:20270121T033000Z
+SUMMARY:썬더 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:OKC Oklahoma City Thunder (원정) vs NO New Orleans Pelicans 
+ (홈)\n미국 중계: KSBI\, GCSEN\, Pelicans.com\, Thunder App
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910393@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270123T010000Z
+DTEND:20270123T033000Z
+SUMMARY:매버릭스 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:DAL Dallas Mavericks (원정) vs NO New Orleans Pelicans (홈)
+ \n미국 중계: GCSEN\, Pelicans.com\, KFAA-TV\, MavsTV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910419@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270126T010000Z
+DTEND:20270126T033000Z
+SUMMARY:캐벌리어스 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:CLE Cleveland Cavaliers (원정) vs NO New Orleans Pelicans (
+ 홈)\n미국 중계: GCSEN\, Pelicans.com\, DAZN CLE
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910434@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270128T013000Z
+DTEND:20270128T040000Z
+SUMMARY:펠리컨스 vs 로케츠
+LOCATION:Toyota Center (Houston)
+DESCRIPTION:NO New Orleans Pelicans (원정) vs HOU Houston Rockets (홈)\
+ n미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910441@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270129T010000Z
+DTEND:20270129T033000Z
+SUMMARY:식서스 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:PHI Philadelphia 76ers (원정) vs NO New Orleans Pelicans (
+ 홈)\n미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910455@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270131T003000Z
+DTEND:20270131T030000Z
+SUMMARY:펠리컨스 vs 캐벌리어스
+LOCATION:Rocket Arena
+DESCRIPTION:NO New Orleans Pelicans (원정) vs CLE Cleveland Cavaliers (
+ 홈)\n미국 중계: GCSEN\, Pelicans.com\, DAZN CLE
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910468@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270202T000000Z
+DTEND:20270202T023000Z
+SUMMARY:펠리컨스 vs 식서스
+LOCATION:Xfinity Mobile Arena
+DESCRIPTION:NO New Orleans Pelicans (원정) vs PHI Philadelphia 76ers (
+ 홈)\n미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910475@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270203T000000Z
+DTEND:20270203T023000Z
+SUMMARY:펠리컨스 vs 매직
+LOCATION:Kia Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs ORL Orlando Magic (홈)\n
+ 미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910488@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270205T000000Z
+DTEND:20270205T023000Z
+SUMMARY:펠리컨스 vs 위저즈
+LOCATION:Capital One Arena
+DESCRIPTION:NO New Orleans Pelicans (원정) vs WSH Washington Wizards (
+ 홈)\n미국 중계: GCSEN\, Pelicans.com\, MNMT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910510@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270207T010000Z
+DTEND:20270207T033000Z
+SUMMARY:펠리컨스 vs 불스
+LOCATION:United Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs CHI Chicago Bulls (홈)\n
+ 미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910522@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270209T000000Z
+DTEND:20270209T023000Z
+SUMMARY:펠리컨스 vs 페이서스
+LOCATION:Gainbridge Fieldhouse
+DESCRIPTION:NO New Orleans Pelicans (원정) vs IND Indiana Pacers (홈)\n
+ 미국 중계: DAZN IND\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910538@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270211T000000Z
+DTEND:20270211T023000Z
+SUMMARY:펠리컨스 vs 호크스
+LOCATION:State Farm Arena
+DESCRIPTION:NO New Orleans Pelicans (원정) vs ATL Atlanta Hawks (홈)\n
+ 미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910558@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270213T010000Z
+DTEND:20270213T033000Z
+SUMMARY:로케츠 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:HOU Houston Rockets (원정) vs NO New Orleans Pelicans (홈)\
+ n미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910572@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270214T190000Z
+DTEND:20270214T213000Z
+SUMMARY:클리퍼스 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:LAC LA Clippers (원정) vs NO New Orleans Pelicans (홈)\n미
+ 국 중계: GCSEN\, Pelicans.com\, ClipperVision
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910581@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270217T030000Z
+DTEND:20270217T053000Z
+SUMMARY:펠리컨스 vs 블레이저스
+LOCATION:Moda Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs POR Portland Trail Blazers
+  (홈)\n미국 중계: KUNP 16\, BlazerVision\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910593@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270218T030000Z
+DTEND:20270218T053000Z
+SUMMARY:펠리컨스 vs 워리어스
+LOCATION:Chase Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs GS Golden State Warriors (
+ 홈)\n미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910607@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270226T010000Z
+DTEND:20270226T033000Z
+SUMMARY:선즈 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs NO New Orleans Pelicans (홈)\n
+ 미국 중계: Suns Live\, GCSEN\, Pelicans.com\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910622@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270228T020000Z
+DTEND:20270228T043000Z
+SUMMARY:펠리컨스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs PHX Phoenix Suns (홈)\n
+ 미국 중계: Suns Live\, Arizona's Family 3TV\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910634@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270302T010000Z
+DTEND:20270302T033000Z
+SUMMARY:재즈 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:UTAH Utah Jazz (원정) vs NO New Orleans Pelicans (홈)\n미
+ 국 중계: GCSEN\, Pelicans.com\, KJZZ-TV\, Jazz+
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910651@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270304T013000Z
+DTEND:20270304T040000Z
+SUMMARY:펠리컨스 vs 로케츠
+LOCATION:Toyota Center (Houston)
+DESCRIPTION:NO New Orleans Pelicans (원정) vs HOU Houston Rockets (홈)\
+ n미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910665@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270306T010000Z
+DTEND:20270306T033000Z
+SUMMARY:벅스 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:MIL Milwaukee Bucks (원정) vs NO New Orleans Pelicans (홈)\
+ n미국 중계: GCSEN\, Pelicans.com\, MyMi\, Bucks App
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910672@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270307T010000Z
+DTEND:20270307T033000Z
+SUMMARY:펠리컨스 vs 그리즐리스
+LOCATION:FedExForum
+DESCRIPTION:NO New Orleans Pelicans (원정) vs MEM Memphis Grizzlies (홈
+ )\n미국 중계: GCSEN\, Pelicans.com\, DAZN MEM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910685@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270309T010000Z
+DTEND:20270309T033000Z
+SUMMARY:펠리컨스 vs 팀버울브스
+LOCATION:Target Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs MIN Minnesota Timberwolves
+  (홈)\n미국 중계: DAZN MIN\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910696@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270311T000000Z
+DTEND:20270311T023000Z
+SUMMARY:펠리컨스 vs 호네츠
+LOCATION:Spectrum Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs CHA Charlotte Hornets (홈
+ )\n미국 중계: DAZN CHA\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910715@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270313T010000Z
+DTEND:20270313T033000Z
+SUMMARY:랩터스 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:TOR Toronto Raptors (원정) vs NO New Orleans Pelicans (홈)\
+ n미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910724@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270314T010000Z
+DTEND:20270314T033000Z
+SUMMARY:펠리컨스 vs 매버릭스
+LOCATION:American Airlines Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs DAL Dallas Mavericks (홈)
+ \n미국 중계: KFAA-TV\, MavsTV\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910743@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270317T000000Z
+DTEND:20270317T023000Z
+SUMMARY:팀버울브스 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:MIN Minnesota Timberwolves (원정) vs NO New Orleans Pelicans
+  (홈)\n미국 중계: GCSEN\, Pelicans.com\, DAZN MIN
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910761@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270319T000000Z
+DTEND:20270319T023000Z
+SUMMARY:호네츠 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:CHA Charlotte Hornets (원정) vs NO New Orleans Pelicans (홈
+ )\n미국 중계: GCSEN\, Pelicans.com\, DAZN CHA
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910767@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270320T000000Z
+DTEND:20270320T023000Z
+SUMMARY:로케츠 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:HOU Houston Rockets (원정) vs NO New Orleans Pelicans (홈)\
+ n미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910779@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270321T190000Z
+DTEND:20270321T213000Z
+SUMMARY:펠리컨스 vs 셀틱스
+LOCATION:TD Garden
+DESCRIPTION:NO New Orleans Pelicans (원정) vs BOS Boston Celtics (홈)\n
+ 미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910795@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270323T233000Z
+DTEND:20270324T020000Z
+SUMMARY:펠리컨스 vs 닉스
+LOCATION:Madison Square Garden
+DESCRIPTION:NO New Orleans Pelicans (원정) vs NY New York Knicks (홈)\n
+ 미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910819@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270327T000000Z
+DTEND:20270327T023000Z
+SUMMARY:펠리컨스 vs 매버릭스
+LOCATION:American Airlines Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs DAL Dallas Mavericks (홈)
+ \n미국 중계: KFAA-TV\, MavsTV\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910836@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270328T230000Z
+DTEND:20270329T013000Z
+SUMMARY:셀틱스 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:BOS Boston Celtics (원정) vs NO New Orleans Pelicans (홈)\n
+ 미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910859@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270401T000000Z
+DTEND:20270401T023000Z
+SUMMARY:펠리컨스 vs 벅스
+LOCATION:Fiserv Forum
+DESCRIPTION:NO New Orleans Pelicans (원정) vs MIL Milwaukee Bucks (홈)\
+ n미국 중계: MyMi\, Bucks App\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910880@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270403T210000Z
+DTEND:20270403T233000Z
+SUMMARY:펠리컨스 vs 썬더
+LOCATION:Paycom Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs OKC Oklahoma City Thunder 
+ (홈)\n미국 중계: KSBI\, Thunder App\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910897@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270406T000000Z
+DTEND:20270406T023000Z
+SUMMARY:위저즈 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:WSH Washington Wizards (원정) vs NO New Orleans Pelicans (
+ 홈)\n미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910904@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270407T010000Z
+DTEND:20270407T033000Z
+SUMMARY:펠리컨스 vs 너게츠
+LOCATION:Ball Arena
+DESCRIPTION:NO New Orleans Pelicans (원정) vs DEN Denver Nuggets (홈)\n
+ 미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910921@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270409T010000Z
+DTEND:20270409T033000Z
+SUMMARY:펠리컨스 vs 재즈
+LOCATION:Delta Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs UTAH Utah Jazz (홈)\n미
+ 국 중계: KJZZ-TV\, Jazz+\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910944@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270411T220000Z
+DTEND:20270412T003000Z
+SUMMARY:불스 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:CHI Chicago Bulls (원정) vs NO New Orleans Pelicans (홈)\n
+ 미국 중계: GCSEN\, Pelicans.com
+END:VEVENT
+END:VCALENDAR

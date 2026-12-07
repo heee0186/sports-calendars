@@ -1,0 +1,835 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//heee0186//sports-calendars//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NBA 선즈
+X-WR-TIMEZONE:Asia/Seoul
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+X-PUBLISHED-TTL:PT3H
+BEGIN:VEVENT
+UID:nba-401909841@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261022T020000Z
+DTEND:20261022T043000Z
+SUMMARY:선즈:블레이저스(83:124)
+LOCATION:Moda Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs POR Portland Trail Blazers (홈)\
+ n미국 중계: NBA League Pass\, KUNP 16\, BlazerVision\, Suns Live\, Ari
+ zona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909860@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261025T020000Z
+DTEND:20261025T043000Z
+SUMMARY:워리어스:선즈(122:131)
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:GS Golden State Warriors (원정) vs PHX Phoenix Suns (홈)\n
+ 미국 중계: NBA TV\, Suns Live\, Arizona's Family CBS5
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909873@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261027T000000Z
+DTEND:20261027T023000Z
+SUMMARY:선즈:썬더(114:125)
+LOCATION:Paycom Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs OKC Oklahoma City Thunder (홈)\n
+ 미국 중계: NBA League Pass\, KSBI\, Suns Live\, Arizona's Family 3TV\,
+  Thunder App
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909286@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261031T020000Z
+DTEND:20261031T043000Z
+SUMMARY:너게츠:선즈(127:120)
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:DEN Denver Nuggets (원정) vs PHX Phoenix Suns (홈)\n미국 
+ 중계: NBA League Pass\, Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909919@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261103T030000Z
+DTEND:20261103T053000Z
+SUMMARY:선즈:워리어스(113:116)
+LOCATION:Chase Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs GS Golden State Warriors (홈)\n
+ 미국 중계: NBA League Pass\, Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909932@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261105T020000Z
+DTEND:20261105T043000Z
+SUMMARY:블레이저스:선즈(132:119)
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:POR Portland Trail Blazers (원정) vs PHX Phoenix Suns (홈)\
+ n미국 중계: KUNP 16\, BlazerVision\, Arizona's Family 3TV\, Suns Live
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909936@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261106T020000Z
+DTEND:20261106T043000Z
+SUMMARY:매직:선즈(104:117)
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:ORL Orlando Magic (원정) vs PHX Phoenix Suns (홈)\n미국 
+ 중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909943@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261108T020000Z
+DTEND:20261108T043000Z
+SUMMARY:로케츠:선즈(99:102)
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:HOU Houston Rockets (원정) vs PHX Phoenix Suns (홈)\n미국
+  중계: Arizona's Family 3TV\, Suns Live
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909958@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261110T020000Z
+DTEND:20261110T043000Z
+SUMMARY:스퍼스:선즈(122:96)
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:SA San Antonio Spurs (원정) vs PHX Phoenix Suns (홈)\n미
+ 국 중계: Arizona's Family 3TV\, Suns Live\, DAZN SAS
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909962@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261111T020000Z
+DTEND:20261111T043000Z
+SUMMARY:클리퍼스:선즈(110:133)
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:LAC LA Clippers (원정) vs PHX Phoenix Suns (홈)\n미국 중
+ 계: Suns Live\, Arizona's Family 3TV\, ClipperVision
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909979@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261113T020000Z
+DTEND:20261113T043000Z
+SUMMARY:호네츠:선즈(96:101)
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:CHA Charlotte Hornets (원정) vs PHX Phoenix Suns (홈)\n미
+ 국 중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909986@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261115T210000Z
+DTEND:20261115T233000Z
+SUMMARY:레이커스:선즈(131:123)
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs PHX Phoenix Suns (홈)\n미
+ 국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, Arizona's Family
+  3TV\, Suns Live
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910001@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261117T020000Z
+DTEND:20261117T043000Z
+SUMMARY:선즈:너게츠(117:105)
+LOCATION:Ball Arena
+DESCRIPTION:PHX Phoenix Suns (원정) vs DEN Denver Nuggets (홈)\n미국 
+ 중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910018@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261119T030000Z
+DTEND:20261119T053000Z
+SUMMARY:선즈:킹스(128:107)
+LOCATION:Golden 1 Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs SAC Sacramento Kings (홈)\n미
+ 국 중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909311@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261121T023000Z
+DTEND:20261121T050000Z
+SUMMARY:선즈:재즈(111:101)
+LOCATION:Delta Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs UTAH Utah Jazz (홈)\n미국 중
+ 계: Suns Live\, KJZZ-TV\, Jazz+\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910042@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261124T010000Z
+DTEND:20261124T033000Z
+SUMMARY:선즈:펠리컨스(123:119)
+LOCATION:Smoothie King Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs NO New Orleans Pelicans (홈)\n
+ 미국 중계: Suns Live\, GCSEN\, Pelicans.com\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909323@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261126T013000Z
+DTEND:20261126T040000Z
+SUMMARY:선즈:로케츠(104:116)
+LOCATION:Toyota Center (Houston)
+DESCRIPTION:PHX Phoenix Suns (원정) vs HOU Houston Rockets (홈)\n미국
+  중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401909332@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261128T020000Z
+DTEND:20261128T043000Z
+SUMMARY:매버릭스:선즈(113:109)
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:DAL Dallas Mavericks (원정) vs PHX Phoenix Suns (홈)\n미
+ 국 중계: Suns Live\, Arizona's Family 3TV\, KFAA-TV\, MavsTV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910053@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261129T220000Z
+DTEND:20261130T003000Z
+SUMMARY:선즈:재즈(105:112)
+LOCATION:Delta Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs UTAH Utah Jazz (홈)\n미국 중
+ 계: Suns Live\, KJZZ-TV\, Jazz+\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910073@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261202T020000Z
+DTEND:20261202T043000Z
+SUMMARY:클리퍼스:선즈(104:94)
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:LAC LA Clippers (원정) vs PHX Phoenix Suns (홈)\n미국 중
+ 계: Suns Live\, Arizona's Family 3TV\, ClipperVision
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910083@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261203T020000Z
+DTEND:20261203T043000Z
+SUMMARY:킹스:선즈(101:116)
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:SAC Sacramento Kings (원정) vs PHX Phoenix Suns (홈)\n미
+ 국 중계: Arizona's Family 3TV\, Suns Live
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401937096@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261206T203000Z
+DTEND:20261206T230000Z
+SUMMARY:선즈:로케츠(110:121)
+LOCATION:Toyota Center (Houston)
+DESCRIPTION:PHX Phoenix Suns (원정) vs HOU Houston Rockets (홈)\n미국
+  중계: Arizona's Family 3TV\, Suns Live
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401937113@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261211T020000Z
+DTEND:20261211T043000Z
+SUMMARY:썬더 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:OKC Oklahoma City Thunder (원정) vs PHX Phoenix Suns (홈)\n
+ 미국 중계: Arizona's Family 3TV\, Suns Live\, KSBI\, Thunder App
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910095@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261213T020000Z
+DTEND:20261213T043000Z
+SUMMARY:팀버울브스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:MIN Minnesota Timberwolves (원정) vs PHX Phoenix Suns (홈)\
+ n미국 중계: Suns Live\, Arizona's Family 3TV\, DAZN MIN
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910112@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261215T020000Z
+DTEND:20261215T043000Z
+SUMMARY:호크스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:ATL Atlanta Hawks (원정) vs PHX Phoenix Suns (홈)\n미국 
+ 중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910119@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261217T000000Z
+DTEND:20261217T023000Z
+SUMMARY:선즈 vs 피스톤스
+LOCATION:Little Caesars Arena
+DESCRIPTION:PHX Phoenix Suns (원정) vs DET Detroit Pistons (홈)\n미국
+  중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910141@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261219T010000Z
+DTEND:20261219T033000Z
+SUMMARY:선즈 vs 벅스
+LOCATION:Fiserv Forum
+DESCRIPTION:PHX Phoenix Suns (원정) vs MIL Milwaukee Bucks (홈)\n미국
+  중계: Suns Live\, MyMi\, Bucks App\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910151@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261220T210000Z
+DTEND:20261220T233000Z
+SUMMARY:선즈 vs 그리즐리스
+LOCATION:FedExForum
+DESCRIPTION:PHX Phoenix Suns (원정) vs MEM Memphis Grizzlies (홈)\n미
+ 국 중계: Suns Live\, DAZN MEM\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910164@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261222T010000Z
+DTEND:20261222T033000Z
+SUMMARY:선즈 vs 팀버울브스
+LOCATION:Target Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs MIN Minnesota Timberwolves (홈)\
+ n미국 중계: Suns Live\, Arizona's Family CBS5\, KPHE\, KPHO
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910183@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261224T020000Z
+DTEND:20261224T043000Z
+SUMMARY:페이서스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:IND Indiana Pacers (원정) vs PHX Phoenix Suns (홈)\n미국 
+ 중계: Suns Live\, DAZN IND\, Arizona's Family CBS5\, KPHE\, KPHO
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910193@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261227T010000Z
+DTEND:20261227T033000Z
+SUMMARY:선즈 vs 매버릭스
+LOCATION:American Airlines Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs DAL Dallas Mavericks (홈)\n미
+ 국 중계: NBA TV\, KFAA-TV\, MavsTV\, Arizona's Family 3TV\, Suns Live
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910209@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261229T020000Z
+DTEND:20261229T043000Z
+SUMMARY:워리어스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:GS Golden State Warriors (원정) vs PHX Phoenix Suns (홈)\n
+ 미국 중계: Arizona's Family CBS5\, Suns Live\, KPHE\, KPHO
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910223@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20261231T020000Z
+DTEND:20261231T043000Z
+SUMMARY:식서스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:PHI Philadelphia 76ers (원정) vs PHX Phoenix Suns (홈)\n미
+ 국 중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910234@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270101T020000Z
+DTEND:20270101T043000Z
+SUMMARY:닉스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:NY New York Knicks (원정) vs PHX Phoenix Suns (홈)\n미국 
+ 중계: NBA TV\, Arizona's Family 3TV\, Suns Live
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910249@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270103T020000Z
+DTEND:20270103T043000Z
+SUMMARY:킹스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:SAC Sacramento Kings (원정) vs PHX Phoenix Suns (홈)\n미
+ 국 중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910262@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270105T020000Z
+DTEND:20270105T043000Z
+SUMMARY:셀틱스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:BOS Boston Celtics (원정) vs PHX Phoenix Suns (홈)\n미국 
+ 중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910272@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270106T030000Z
+DTEND:20270106T053000Z
+SUMMARY:선즈 vs 너게츠
+LOCATION:Ball Arena
+DESCRIPTION:PHX Phoenix Suns (원정) vs DEN Denver Nuggets (홈)\n미국 
+ 중계: NBC
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910296@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270109T023000Z
+DTEND:20270109T050000Z
+SUMMARY:선즈 vs 매버릭스
+LOCATION:American Airlines Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs DAL Dallas Mavericks (홈)\n미
+ 국 중계: ESPN\, Suns Live\, KFAA-TV\, MavsTV\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910311@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270111T000000Z
+DTEND:20270111T023000Z
+SUMMARY:불스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:CHI Chicago Bulls (원정) vs PHX Phoenix Suns (홈)\n미국 
+ 중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910330@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270114T003000Z
+DTEND:20270114T030000Z
+SUMMARY:선즈 vs 랩터스
+LOCATION:Scotiabank Arena
+DESCRIPTION:PHX Phoenix Suns (원정) vs TOR Toronto Raptors (홈)\n미국
+  중계: Arizona's Family 3TV\, Suns Live
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910344@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270116T000000Z
+DTEND:20270116T023000Z
+SUMMARY:선즈 vs 페이서스
+LOCATION:Gainbridge Fieldhouse
+DESCRIPTION:PHX Phoenix Suns (원정) vs IND Indiana Pacers (홈)\n미국 
+ 중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910367@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270119T033000Z
+DTEND:20270119T060000Z
+SUMMARY:선즈 vs 클리퍼스
+LOCATION:Intuit Dome
+DESCRIPTION:PHX Phoenix Suns (원정) vs LAC LA Clippers (홈)\n미국 중
+ 계: NBA TV\, Suns Live\, ClipperVision\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910381@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270121T020000Z
+DTEND:20270121T043000Z
+SUMMARY:그리즐리스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:MEM Memphis Grizzlies (원정) vs PHX Phoenix Suns (홈)\n미
+ 국 중계: Suns Live\, Arizona's Family 3TV\, DAZN MEM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910395@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270123T020000Z
+DTEND:20270123T043000Z
+SUMMARY:재즈 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:UTAH Utah Jazz (원정) vs PHX Phoenix Suns (홈)\n미국 중
+ 계: Suns Live\, Arizona's Family 3TV\, KJZZ-TV\, Jazz+
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910407@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270124T210000Z
+DTEND:20270124T233000Z
+SUMMARY:재즈 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:UTAH Utah Jazz (원정) vs PHX Phoenix Suns (홈)\n미국 중
+ 계: Suns Live\, Arizona's Family 3TV\, KJZZ-TV\, Jazz+
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910423@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270127T003000Z
+DTEND:20270127T030000Z
+SUMMARY:선즈 vs 닉스
+LOCATION:Madison Square Garden
+DESCRIPTION:PHX Phoenix Suns (원정) vs NY New York Knicks (홈)\n미국 
+ 중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910431@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270128T003000Z
+DTEND:20270128T030000Z
+SUMMARY:선즈 vs 네츠
+LOCATION:Barclays Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs BKN Brooklyn Nets (홈)\n미국 
+ 중계: DAZN (YES)\, Arizona's Family 3TV\, Suns Live
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910446@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270130T003000Z
+DTEND:20270130T030000Z
+SUMMARY:선즈 vs 셀틱스
+LOCATION:TD Garden
+DESCRIPTION:PHX Phoenix Suns (원정) vs BOS Boston Celtics (홈)\n미국 
+ 중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910462@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270131T230000Z
+DTEND:20270201T013000Z
+SUMMARY:선즈 vs 팀버울브스
+LOCATION:Target Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs MIN Minnesota Timberwolves (홈)\
+ n미국 중계: Suns Live\, Arizona's Family 3TV\, DAZN MIN
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910485@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270204T020000Z
+DTEND:20270204T043000Z
+SUMMARY:캐벌리어스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:CLE Cleveland Cavaliers (원정) vs PHX Phoenix Suns (홈)\n
+ 미국 중계: Suns Live\, Arizona's Family 3TV\, DAZN CLE
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910502@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270206T020000Z
+DTEND:20270206T043000Z
+SUMMARY:로케츠 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:HOU Houston Rockets (원정) vs PHX Phoenix Suns (홈)\n미국
+  중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910512@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270207T030000Z
+DTEND:20270207T053000Z
+SUMMARY:선즈 vs 킹스
+LOCATION:Golden 1 Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs SAC Sacramento Kings (홈)\n미
+ 국 중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910527@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270209T023000Z
+DTEND:20270209T050000Z
+SUMMARY:레이커스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:LAL Los Angeles Lakers (원정) vs PHX Phoenix Suns (홈)\n미
+ 국 중계: NBCSN\, Spectrum Sports Net\, Spectrum Sports Net +
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910543@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270211T020000Z
+DTEND:20270211T043000Z
+SUMMARY:피스톤스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:DET Detroit Pistons (원정) vs PHX Phoenix Suns (홈)\n미국
+  중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910552@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270213T000000Z
+DTEND:20270213T023000Z
+SUMMARY:선즈 vs 호크스
+LOCATION:State Farm Arena
+DESCRIPTION:PHX Phoenix Suns (원정) vs ATL Atlanta Hawks (홈)\n미국 
+ 중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910569@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270214T180000Z
+DTEND:20270214T203000Z
+SUMMARY:선즈 vs 캐벌리어스
+LOCATION:Rocket Arena
+DESCRIPTION:PHX Phoenix Suns (원정) vs CLE Cleveland Cavaliers (홈)\n
+ 미국 중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910574@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270216T000000Z
+DTEND:20270216T023000Z
+SUMMARY:선즈 vs 위저즈
+LOCATION:Capital One Arena
+DESCRIPTION:PHX Phoenix Suns (원정) vs WSH Washington Wizards (홈)\n미
+ 국 중계: Arizona's Family 3TV\, Suns Live\, MNMT
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910587@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270218T000000Z
+DTEND:20270218T023000Z
+SUMMARY:선즈 vs 식서스
+LOCATION:Xfinity Mobile Arena
+DESCRIPTION:PHX Phoenix Suns (원정) vs PHI Philadelphia 76ers (홈)\n미
+ 국 중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910607@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270226T010000Z
+DTEND:20270226T033000Z
+SUMMARY:선즈 vs 펠리컨스
+LOCATION:Smoothie King Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs NO New Orleans Pelicans (홈)\n
+ 미국 중계: Suns Live\, GCSEN\, Pelicans.com\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910622@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270228T020000Z
+DTEND:20270228T043000Z
+SUMMARY:펠리컨스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:NO New Orleans Pelicans (원정) vs PHX Phoenix Suns (홈)\n
+ 미국 중계: Suns Live\, Arizona's Family 3TV\, GCSEN\, Pelicans.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910637@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270302T023000Z
+DTEND:20270302T050000Z
+SUMMARY:위저즈 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:WSH Washington Wizards (원정) vs PHX Phoenix Suns (홈)\n미
+ 국 중계: NBCSN\, Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910652@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270304T020000Z
+DTEND:20270304T043000Z
+SUMMARY:네츠 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:BKN Brooklyn Nets (원정) vs PHX Phoenix Suns (홈)\n미국 
+ 중계: DAZN (YES)\, Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910666@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270306T020000Z
+DTEND:20270306T043000Z
+SUMMARY:팀버울브스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:MIN Minnesota Timberwolves (원정) vs PHX Phoenix Suns (홈)\
+ n미국 중계: Suns Live\, Arizona's Family 3TV\, DAZN MIN
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910683@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270309T003000Z
+DTEND:20270309T030000Z
+SUMMARY:선즈 vs 히트
+LOCATION:Kaseya Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs MIA Miami Heat (홈)\n미국 중
+ 계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910689@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270310T000000Z
+DTEND:20270310T023000Z
+SUMMARY:선즈 vs 매직
+LOCATION:Kia Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs ORL Orlando Magic (홈)\n미국 
+ 중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910709@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270312T010000Z
+DTEND:20270312T033000Z
+SUMMARY:선즈 vs 불스
+LOCATION:United Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs CHI Chicago Bulls (홈)\n미국 
+ 중계: Arizona's Family 3TV\, Suns Live
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910722@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270313T230000Z
+DTEND:20270314T013000Z
+SUMMARY:선즈 vs 호네츠
+LOCATION:Spectrum Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs CHA Charlotte Hornets (홈)\n미
+ 국 중계: DAZN CHA\, Arizona's Family 3TV\, Suns Live
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910737@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270316T000000Z
+DTEND:20270316T023000Z
+SUMMARY:선즈 vs 그리즐리스
+LOCATION:FedExForum
+DESCRIPTION:PHX Phoenix Suns (원정) vs MEM Memphis Grizzlies (홈)\n미
+ 국 중계: Suns Live\, Arizona's Family 3TV\, DAZN MEM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910755@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270318T020000Z
+DTEND:20270318T043000Z
+SUMMARY:선즈 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:PHX Phoenix Suns (원정) vs LAL Los Angeles Lakers (홈)\n미
+ 국 중계: ESPN\, Spectrum Sports Net\, Spectrum Sports Net +\, Arizona's
+  Family 3TV\, Suns Live
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910771@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270320T023000Z
+DTEND:20270320T050000Z
+SUMMARY:히트 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:MIA Miami Heat (원정) vs PHX Phoenix Suns (홈)\n미국 중
+ 계: NBA TV\, Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910782@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270321T210000Z
+DTEND:20270321T233000Z
+SUMMARY:블레이저스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:POR Portland Trail Blazers (원정) vs PHX Phoenix Suns (홈)\
+ n미국 중계: KUNP 16\, BlazerVision\, Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910799@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270324T030000Z
+DTEND:20270324T053000Z
+SUMMARY:썬더 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:OKC Oklahoma City Thunder (원정) vs PHX Phoenix Suns (홈)\n
+ 미국 중계: NBC\, KSBI\, Thunder App
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910808@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270325T020000Z
+DTEND:20270325T043000Z
+SUMMARY:썬더 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:OKC Oklahoma City Thunder (원정) vs PHX Phoenix Suns (홈)\n
+ 미국 중계: KSBI\, Arizona's Family 3TV\, Suns Live\, Thunder App
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910822@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270327T020000Z
+DTEND:20270327T043000Z
+SUMMARY:벅스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:MIL Milwaukee Bucks (원정) vs PHX Phoenix Suns (홈)\n미국
+  중계: Suns Live\, Arizona's Family 3TV\, MyMi\, Bucks App
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910838@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270329T010000Z
+DTEND:20270329T033000Z
+SUMMARY:랩터스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:TOR Toronto Raptors (원정) vs PHX Phoenix Suns (홈)\n미국
+  중계: Suns Live\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910846@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270330T013000Z
+DTEND:20270330T040000Z
+SUMMARY:선즈 vs 스퍼스
+LOCATION:Frost Bank Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs SA San Antonio Spurs (홈)\n미
+ 국 중계: NBCSN
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910861@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270401T000000Z
+DTEND:20270401T023000Z
+SUMMARY:선즈 vs 스퍼스
+LOCATION:Frost Bank Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs SA San Antonio Spurs (홈)\n미
+ 국 중계: Suns Live\, DAZN SAS\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910877@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270403T020000Z
+DTEND:20270403T043000Z
+SUMMARY:너게츠 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:DEN Denver Nuggets (원정) vs PHX Phoenix Suns (홈)\n미국 
+ 중계: Prime Video
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910889@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270404T203000Z
+DTEND:20270404T230000Z
+SUMMARY:선즈 vs 클리퍼스
+LOCATION:Intuit Dome
+DESCRIPTION:PHX Phoenix Suns (원정) vs LAC LA Clippers (홈)\n미국 중
+ 계: Suns Live\, ClipperVision\, Arizona's Family 3TV
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910908@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270407T030000Z
+DTEND:20270407T053000Z
+SUMMARY:선즈 vs 워리어스
+LOCATION:Chase Center
+DESCRIPTION:PHX Phoenix Suns (원정) vs GS Golden State Warriors (홈)\n
+ 미국 중계: NBC
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910935@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270410T020000Z
+DTEND:20270410T043000Z
+SUMMARY:그리즐리스 vs 선즈
+LOCATION:Mortgage Matchup Center
+DESCRIPTION:MEM Memphis Grizzlies (원정) vs PHX Phoenix Suns (홈)\n미
+ 국 중계: Suns Live\, Arizona's Family 3TV\, DAZN MEM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910951@sports-calendars
+DTSTAMP:20261207T013457Z
+DTSTART:20270412T003000Z
+DTEND:20270412T030000Z
+SUMMARY:선즈 vs 레이커스
+LOCATION:crypto.com Arena
+DESCRIPTION:PHX Phoenix Suns (원정) vs LAL Los Angeles Lakers (홈)\n미
+ 국 중계: Spectrum Sports Net\, Spectrum Sports Net +\, Suns Live\, Ariz
+ ona's Family 3TV
+END:VEVENT
+END:VCALENDAR
