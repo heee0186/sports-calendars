@@ -58,3 +58,9 @@
 | 호네츠 (CHA) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-cha.ics` |
 | 호크스 (ATL) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-atl.ics` |
 | 히트 (MIA) | `https://raw.githubusercontent.com/heee0186/sports-calendars/main/nba-mia.ics` |
+
+## F1
+
+`https://raw.githubusercontent.com/heee0186/sports-calendars/main/f1.ics`
+
+그랑프리마다 주말 전체를 덮는 종일 일정 하나(`F1 아부다비 그랑프리`)와 세션(연습1~3, 스프린트 예선, 스프린트, 예선, 결승)이 들어갑니다. 세션이 끝나면 결과(1~3위)가 붙습니다. 데이터: ESPN. 다음 시즌 세션 시간은 ESPN에 올라오는 대로 자동으로 추가됩니다.

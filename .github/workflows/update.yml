@@ -5,6 +5,8 @@ on:
     # 한국 시간 오전 10시~밤 11시 매시 + 새벽 6시 (경기 끝난 뒤 결과 반영 — NBA는 한국 오전·낮)
     - cron: "7 1-14 * * *"
     - cron: "7 21 * * *"
+    # F1 유럽·중동 세션은 한국 밤~새벽에 끝남
+    - cron: "7 15-20 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -30,6 +32,9 @@ jobs:
         continue-on-error: true
       - name: NBA
         run: python scripts/nba.py .
+        continue-on-error: true
+      - name: F1
+        run: python scripts/f1.py .
         continue-on-error: true
       - name: 바뀐 것만 커밋
         run: |
